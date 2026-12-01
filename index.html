@@ -3,10 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mingle · Privacy Policy and Terms of Service</title>
-<meta name="description" content="Mingle is an anonymous stranger-chat app. Read its privacy policy and terms of service.">
+<title>Mingle · Privacy Policy</title>
+<meta name="description" content="How Mingle handles your data: no accounts, no message history, ads by Google AdMob, relay by Cloudflare.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://dantevallejos-1.github.io/privacy.html">
+<link rel="alternate" hreflang="es" href="https://dantevallejos-1.github.io/es/privacy.html">
+<link rel="alternate" hreflang="hi" href="https://dantevallejos-1.github.io/hi/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://dantevallejos-1.github.io/privacy.html">
 <style>
 :root{--accent:#F5C518;--ink:#0A0A0B;--body:#3C3C43;--muted:#6B6B75;--line:#E6E6EA;--bg:#FFFFFF;--soft:#FAFAFB}
 *{box-sizing:border-box}
@@ -19,10 +23,14 @@ header.site{background:var(--ink);color:#fff}
 header.site .wrap{display:flex;align-items:center;gap:12px;height:60px}
 .logo{width:26px;height:26px;border-radius:8px;background:var(--accent);display:inline-block;flex:0 0 auto}
 .brand{font-weight:700;letter-spacing:-.01em;color:#fff;text-decoration:none;font-size:16px}
-header.site nav{margin-left:auto;display:flex;gap:18px}
+header.site nav{margin-left:auto;display:flex;gap:16px;align-items:center}
 header.site nav a{color:#CFCFD6;text-decoration:none;font-size:14px;font-weight:500}
 header.site nav a:hover{color:var(--accent);background:none}
-.doc{padding:38px 0 10px}
+.lang{border:1px solid #33333A;border-radius:999px;padding:3px 10px;font-size:12.5px;color:#CFCFD6}
+.lang a{color:#CFCFD6;text-decoration:none;padding:0 4px}
+.lang a.active{color:var(--accent);font-weight:700}
+.notice{background:#FFF9E6;border:1px solid #F1E3A8;border-radius:10px;padding:10px 14px;font-size:13.5px;color:#5A4B00;margin:22px 0 0}
+.doc{padding:34px 0 10px}
 .doc h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin:0 0 6px}
 .doc .meta{color:var(--muted);font-size:13.5px;margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid var(--line)}
 .doc h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:34px 0 10px;scroll-margin-top:74px}
@@ -48,31 +56,42 @@ footer a{color:var(--body)}
 .card p{margin:0;font-size:14px;color:var(--muted)}
 .card .go{display:inline-block;margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:600;color:var(--ink)}
 .note{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:14px 18px;margin:26px 0;font-size:14.5px}
-@media(max-width:620px){.cards{grid-template-columns:1fr}.toc ol{columns:1}.doc h1{font-size:25px}.hero h1{font-size:27px}.wrap{padding:0 18px}}
-@media print{header.site,footer,.toc{display:none}.doc{padding-top:0}a{text-decoration:none}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}.toc ol{columns:1}.doc h1{font-size:25px}.hero h1{font-size:27px}.wrap{padding:0 18px}header.site nav{gap:10px}}
+@media print{header.site,footer,.toc,.notice{display:none}.doc{padding-top:0}a{text-decoration:none}}
 </style>
 </head>
 <body>
 <header class="site"><div class="wrap">
 <a class="brand" href="index.html"><span class="logo"></span> Mingle</a>
-<nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Service</a><span class="lang" title="Language"><a href="privacy.html" class="active">English</a><a href="es/privacy.html">Español</a><a href="hi/privacy.html">हिन्दी</a></span></nav>
 </div></header>
 <main class="wrap">
-<section class="doc"><section class="hero">
-<h1>Mingle</h1>
-<p>Anonymous stranger chat. No account, no name, no message history on the server. These pages are the terms you accept in the app, published here so they are readable by anyone.</p>
-</section>
+
+<section class="doc"><div class="hero"><h1>Mingle</h1><p>Anonymous stranger chat. No account, no name, no message history on the server. These pages are the terms you accept in the app, published here so they are readable by anyone.</p></div>
 <div class="cards">
-<a class="card" href="privacy.html"><h2>Privacy Policy</h2><p>What the app collects, what it does not, and who processes data: Google AdMob for ads, Cloudflare for the relay.</p><span class="go">Read the policy &rarr;</span></a>
-<a class="card" href="terms.html"><h2>Terms of Service</h2><p>The rules for using Mingle, including the 18+ requirement and how disputes are handled.</p><span class="go">Read the terms &rarr;</span></a>
+<a class="card" href="privacy.html"><h2>Privacy Policy</h2><p>What the app collects, what it does not, and who processes data: Google AdMob for ads, Cloudflare for the relay.</p><span class="go">Read &rarr;</span></a>
+<a class="card" href="terms.html"><h2>Terms of Service</h2><p>The rules for using Mingle, including the 18+ requirement and how disputes are handled.</p><span class="go">Read &rarr;</span></a>
 </div>
 <div class="note"><strong>Contact.</strong> For privacy requests, abuse reports or anything else, email <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a>. Include the app version and enough detail to understand the issue. Never send passwords.</div>
-<p class="meta" style="color:#6B6B75;font-size:13.5px">Version 2.0 &middot; Effective 29 November 2026 &middot; Applies to the Mingle Android app (com.mingle.app).</p>
-</section>
+<p class="meta" style="color:#6B6B75;font-size:13.5px">Version 3.0 &middot; Effective 30 November 2026 &middot; com.mingle.app</p></section>
 </main>
 <footer><div class="wrap">
-<p>Mingle · Questions, privacy requests and abuse reports: <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a></p>
-<p>&copy; 2026 Mingle. This page is the privacy policy and terms of service for the Mingle Android app.</p>
+<p>Mingle &middot; Questions, privacy requests and abuse reports: <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a></p>
+<p>&copy; 2026 Mingle. These pages are the privacy policy and terms of service for the Mingle Android app.</p>
 </div></footer>
+<script>
+(function(){
+  try{
+    var saved = localStorage.getItem('mingle_lang_choice');
+    if(saved) return;                       // the visitor already chose a language
+    var here = document.documentElement.lang;
+    var want = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    want = String(want).toLowerCase().split('-')[0];
+    var map = {"es": "es/privacy.html", "hi": "hi/privacy.html"};                           // language -> path of the translated page
+    var target = map[want];
+    if(target && want !== here){ location.replace(target); }
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
