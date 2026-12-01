@@ -7,6 +7,10 @@
 <meta name="description" content="The rules for using Mingle, the anonymous stranger-chat app.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://dantevallejos-1.github.io/privacy.html">
+<link rel="alternate" hreflang="es" href="https://dantevallejos-1.github.io/es/privacy.html">
+<link rel="alternate" hreflang="hi" href="https://dantevallejos-1.github.io/hi/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://dantevallejos-1.github.io/privacy.html">
 <style>
 :root{--accent:#F5C518;--ink:#0A0A0B;--body:#3C3C43;--muted:#6B6B75;--line:#E6E6EA;--bg:#FFFFFF;--soft:#FAFAFB}
 *{box-sizing:border-box}
@@ -19,10 +23,14 @@ header.site{background:var(--ink);color:#fff}
 header.site .wrap{display:flex;align-items:center;gap:12px;height:60px}
 .logo{width:26px;height:26px;border-radius:8px;background:var(--accent);display:inline-block;flex:0 0 auto}
 .brand{font-weight:700;letter-spacing:-.01em;color:#fff;text-decoration:none;font-size:16px}
-header.site nav{margin-left:auto;display:flex;gap:18px}
+header.site nav{margin-left:auto;display:flex;gap:16px;align-items:center}
 header.site nav a{color:#CFCFD6;text-decoration:none;font-size:14px;font-weight:500}
 header.site nav a:hover{color:var(--accent);background:none}
-.doc{padding:38px 0 10px}
+.lang{border:1px solid #33333A;border-radius:999px;padding:3px 10px;font-size:12.5px;color:#CFCFD6}
+.lang a{color:#CFCFD6;text-decoration:none;padding:0 4px}
+.lang a.active{color:var(--accent);font-weight:700}
+.notice{background:#FFF9E6;border:1px solid #F1E3A8;border-radius:10px;padding:10px 14px;font-size:13.5px;color:#5A4B00;margin:22px 0 0}
+.doc{padding:34px 0 10px}
 .doc h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin:0 0 6px}
 .doc .meta{color:var(--muted);font-size:13.5px;margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid var(--line)}
 .doc h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:34px 0 10px;scroll-margin-top:74px}
@@ -48,19 +56,20 @@ footer a{color:var(--body)}
 .card p{margin:0;font-size:14px;color:var(--muted)}
 .card .go{display:inline-block;margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:600;color:var(--ink)}
 .note{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:14px 18px;margin:26px 0;font-size:14.5px}
-@media(max-width:620px){.cards{grid-template-columns:1fr}.toc ol{columns:1}.doc h1{font-size:25px}.hero h1{font-size:27px}.wrap{padding:0 18px}}
-@media print{header.site,footer,.toc{display:none}.doc{padding-top:0}a{text-decoration:none}}
+@media(max-width:620px){.cards{grid-template-columns:1fr}.toc ol{columns:1}.doc h1{font-size:25px}.hero h1{font-size:27px}.wrap{padding:0 18px}header.site nav{gap:10px}}
+@media print{header.site,footer,.toc,.notice{display:none}.doc{padding-top:0}a{text-decoration:none}}
 </style>
 </head>
 <body>
 <header class="site"><div class="wrap">
 <a class="brand" href="index.html"><span class="logo"></span> Mingle</a>
-<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></nav>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Service</a><span class="lang" title="Language"><a href="privacy.html" class="active">English</a><a href="es/privacy.html">Español</a><a href="hi/privacy.html">हिन्दी</a></span></nav>
 </div></header>
 <main class="wrap">
-<article class="doc"><h1>Mingle Terms of Service</h1><p class="meta">Version 2.0 &middot; Effective 29 November 2026</p><div class="toc"><p>On this page</p><ol><li><a href="#1-who-we-are-and-what-this-document-is">1. Who we are and what this document is</a></li><li><a href="#2-who-may-use-mingle">2. Who may use Mingle</a></li><li><a href="#3-what-mingle-is-and-what-it-is-not">3. What Mingle is — and what it is not</a></li><li><a href="#4-your-conduct">4. Your conduct</a></li><li><a href="#5-content-you-send">5. Content you send</a></li><li><a href="#6-content-sent-by-other-people">6. Content sent by other people</a></li><li><a href="#7-privacy">7. Privacy</a></li><li><a href="#8-third-party-services-and-networks">8. Third-party services and networks</a></li><li><a href="#9-availability-changes-and-limits">9. Availability, changes and limits</a></li><li><a href="#10-ending-your-use">10. Ending your use</a></li><li><a href="#11-disclaimers">11. Disclaimers</a></li><li><a href="#12-limitation-of-liability">12. Limitation of liability</a></li><li><a href="#13-indemnity">13. Indemnity</a></li><li><a href="#14-governing-law-and-disputes">14. Governing law and disputes</a></li><li><a href="#15-contact">15. Contact</a></li><li><a href="#16-general">16. General</a></li></ol></div>
+<div class="notice">The Terms of Service are available in English only. Translations of the Privacy Policy are available in <a href="es/privacy.html">Español</a> and <a href="hi/privacy.html">हिन्दी</a>.</div>
+<article class="doc"><h1>Mingle Terms of Service</h1><p class="meta">Version 3.0 &middot; Effective 30 November 2026</p><div class="toc"><p>On this page</p><ol><li><a href="#1-who-we-are-and-what-this-document-is">1. Who we are and what this document is</a></li><li><a href="#2-who-may-use-mingle">2. Who may use Mingle</a></li><li><a href="#3-what-mingle-is-and-what-it-is-not">3. What Mingle is — and what it is not</a></li><li><a href="#4-your-conduct">4. Your conduct</a></li><li><a href="#5-content-you-send">5. Content you send</a></li><li><a href="#6-content-sent-by-other-people">6. Content sent by other people</a></li><li><a href="#7-privacy">7. Privacy</a></li><li><a href="#8-third-party-services-and-networks">8. Third-party services and networks</a></li><li><a href="#9-availability-changes-and-limits">9. Availability, changes and limits</a></li><li><a href="#10-ending-your-use">10. Ending your use</a></li><li><a href="#11-disclaimers">11. Disclaimers</a></li><li><a href="#12-limitation-of-liability">12. Limitation of liability</a></li><li><a href="#13-indemnity">13. Indemnity</a></li><li><a href="#14-governing-law-and-disputes">14. Governing law and disputes</a></li><li><a href="#15-contact">15. Contact</a></li><li><a href="#16-general">16. General</a></li></ol></div>
 <h2 id="1-who-we-are-and-what-this-document-is">1. Who we are and what this document is</h2>
-<p>Mingle is an Android application for anonymous one-to-one text, photo and voice chat with random strangers. In these Terms, "Mingle", "we", "us" and "our" mean the developer of the Mingle application. "You" means the person using the app.</p>
+<p>Mingle is an Android application for anonymous one-to-one text and voice chat with random strangers. In these Terms, "Mingle", "we", "us" and "our" mean the developer of the Mingle application. "You" means the person using the app.</p>
 <p>These Terms are a binding agreement between you and us. They apply when you download, install or use Mingle. Please read them together with the Privacy Policy, which forms part of these Terms.</p>
 <p>By checking the box and tapping the continue button, you confirm that you have read and understood these Terms and the Privacy Policy, and that you agree to be bound by them. If you do not agree, do not check the box: close the app and do not use Mingle.</p>
 <h2 id="2-who-may-use-mingle">2. Who may use Mingle</h2>
@@ -68,14 +77,14 @@ footer a{color:var(--body)}
 <p>Mingle is not directed to children. We do not knowingly allow anyone under 18 to use it. If you believe a minor is using Mingle, please report it by email to <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a> (see section 15).</p>
 <h2 id="3-what-mingle-is-and-what-it-is-not">3. What Mingle is — and what it is not</h2>
 <p>Mingle connects you with a stranger at random. It is not a dating service, a counselling service, an emergency service, a marketplace, or a verified social network.</p>
-<ul><li>We do not verify anyone's identity, age, location, gender or intentions. A person's name, country flag and avatar colour are chosen by that person and may be false.</li><li>Conversations are not reviewed or moderated before they reach you. We do not screen messages for content, apart from automated blocking of links and phone numbers on the server.</li><li>The other person can screenshot, record, copy or otherwise save what you send. We cannot prevent that and cannot delete copies they have made.</li><li>Mingle does not currently provide in-app reporting or blocking tools. You can end a chat at any time, but ending it does not remove what the other person has already received or saved.</li><li>An "anonymous" chat means that Mingle does not ask for your real name and does not show your account identity to the other person. It is not a guarantee that you cannot be identified. What you write, your writing style, a photo, a voice, your network or your device may reveal who you are. Do not share information you would not want a stranger to keep.</li></ul>
+<ul><li>We do not verify anyone's identity, age, location, gender or intentions. A person's name, country flag and avatar colour are chosen by that person and may be false.</li><li>Conversations are not reviewed or moderated before they reach you. We do not screen messages for content, apart from automated blocking of links and phone numbers on the server.</li><li>The other person can screenshot, record, copy or otherwise save what you send. We cannot prevent that and cannot delete copies they have made.</li><li>Mingle does not currently provide in-app reporting or blocking tools. You can end a chat at any time, but ending it does not remove what the other person has already received or saved.</li><li>An "anonymous" chat means that Mingle does not ask for your real name and does not show your account identity to the other person. It is not a guarantee that you cannot be identified. What you write, your writing style, your voice, your network or your device may reveal who you are. Do not share information you would not want a stranger to keep.</li></ul>
 <p>Use Mingle with the same caution you would use with any stranger. If you feel unsafe or threatened, end the chat and contact the appropriate authorities. Do not rely on Mingle in an emergency.</p>
 <h2 id="4-your-conduct">4. Your conduct</h2>
 <p>You are responsible for what you send and for how you treat other people. You must not use Mingle to:</p>
 <ul><li>break any law or help anyone else break it;</li><li>send or request child sexual abuse material, or sexual content involving minors;</li><li>share non-consensual intimate images, sexual content sent without consent, or private information about another person without permission;</li><li>threaten, harass, stalk, bully, defame, discriminate against or incite violence against anyone;</li><li>impersonate another person or misrepresent your affiliation with anyone;</li><li>send spam, scams, phishing, chain messages, advertising or fraudulent offers;</li><li>distribute malware, attempt to hack, probe, overload or disrupt Mingle or its servers, or use bots, scrapers or automated tools to access the service;</li><li>evade a block, suspension or other restriction;</li><li>record or publish another person's image or voice without the consent required by law.</li></ul>
 <p>The server blocks links and phone numbers in messages, but that filter is not perfect. It is a technical measure, not a promise that all prohibited content will be caught.</p>
 <h2 id="5-content-you-send">5. Content you send</h2>
-<p>You keep ownership of the text, photos and voice messages you send. To operate the service, you grant us a limited, non-exclusive, worldwide, royalty-free licence to transmit, copy, process and display your content solely as needed to deliver it to your matched peer and to run, secure and troubleshoot Mingle. We do not claim ownership of your content and we do not use it for advertising.</p>
+<p>You keep ownership of the text and voice messages you send. To operate the service, you grant us a limited, non-exclusive, worldwide, royalty-free licence to transmit, copy, process and display your content solely as needed to deliver it to your matched peer and to run, secure and troubleshoot Mingle. We do not claim ownership of your content and we do not use it for advertising.</p>
 <p>You confirm that you have the rights needed to send your content and that sending it does not violate anyone else's rights or any law. You are solely responsible for your content.</p>
 <p>Deleting a message in the app removes it from your screen. If the message is yours, the app also asks the other person's app to remove it. This is a request, not a guarantee: the other person may have already copied or saved it, may be using a modified app, or may be offline. Edited and deleted messages are not retained in a server-side message history because Mingle does not keep one.</p>
 <h2 id="6-content-sent-by-other-people">6. Content sent by other people</h2>
@@ -83,7 +92,7 @@ footer a{color:var(--body)}
 <p>We may, but are not obliged to, review, block, remove or restrict content or access where we believe it is necessary to protect users, comply with the law or operate the service. We do not monitor every chat, and the absence of action is not approval.</p>
 <h2 id="7-privacy">7. Privacy</h2>
 <p>Our Privacy Policy explains what data Mingle processes, why, where it goes and how long it is kept. It is part of these Terms. The most important points are:</p>
-<ul><li>There are no accounts, and Mingle does not ask for your real name, email address or phone number.</li><li>Your messages, photos and voice notes are relayed through our server to the person you are matched with. The server is designed not to keep a message history; room state is temporary.</li><li>Your profile photo, settings and a random device identifier are stored on your device. Your profile photo is not sent to the other person in this version.</li><li>The other person receives what you send and can keep it. Cloudflare, our hosting provider, processes connection data such as your IP address to deliver the service.</li><li>Mingle is supported by advertising supplied by Google AdMob. AdMob may use your device's advertising ID and technical connection data to select and measure ads, subject to the consent choices you make. We do not sell personal data.</li></ul>
+<ul><li>There are no accounts, and Mingle does not ask for your real name, email address or phone number.</li><li>Your messages and voice notes are relayed through our server to the person you are matched with. The server is designed not to keep a message history; room state is temporary.</li><li>Your profile photo, settings and a random device identifier are stored on your device. Your profile photo is not sent to the other person in this version.</li><li>The other person receives what you send and can keep it. Cloudflare, our hosting provider, processes connection data such as your IP address to deliver the service.</li><li>Mingle is supported by advertising supplied by Google AdMob. AdMob may use your device's advertising ID and technical connection data to select and measure ads, subject to the consent choices you make. We do not sell personal data.</li></ul>
 <h2 id="8-third-party-services-and-networks">8. Third-party services and networks</h2>
 <p>Mingle uses Cloudflare Workers and Durable Objects to match users and relay messages, and it runs on your device's operating system and network. Ads are provided by Google AdMob, and the Google Mobile Ads SDK may contact Google's servers to request, display and measure them. Your use of those services may also be subject to the terms and privacy policies of Cloudflare, Google, your mobile operator and your device manufacturer. We are not responsible for those third parties.</p>
 <h2 id="9-availability-changes-and-limits">9. Availability, changes and limits</h2>
@@ -101,16 +110,30 @@ footer a{color:var(--body)}
 <p>To the extent permitted by law, you agree to indemnify and hold harmless the developer of Mingle from claims, losses, liabilities, damages, costs and reasonable legal fees arising from your content, your use of Mingle, or your breach of these Terms or of another person's rights. We will tell you about a claim and may participate in defending it.</p>
 <h2 id="14-governing-law-and-disputes">14. Governing law and disputes</h2>
 <p>These Terms are governed by the laws applicable to the operator of Mingle, without regard to conflict-of-law rules. If you are a consumer, you also benefit from the mandatory protections of the law of the country where you live, and nothing in these Terms removes them.</p>
-<p>Before starting a formal dispute, please contact us using the details in section 15 and give us a reasonable chance to resolve the issue. Any dispute that cannot be resolved informally may be brought before the courts that have jurisdiction over the operator of Mingle, unless the law of your country gives you the right to bring it elsewhere.</p>
+<p>Before starting a formal dispute, please contact us using the details in section 15 and give us a reasonable chance to resolve the issue. Any dispute that cannot be resolved informally may be brought before the courts that have jurisdiction over the operator of Mingle, unless the law of your country gives you the right to bring it elsewhere. If you live in India, Indian law applies to these Terms without prejudice to any mandatory protection Indian law gives you as a consumer, and the courts in India have jurisdiction.</p>
 <h2 id="15-contact">15. Contact</h2>
-<p>Questions about these Terms, the Privacy Policy, or a report of abuse can be sent by email to <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a>. Please include the app version and enough detail for us to understand the issue. Do not send passwords or other secrets.</p>
+<p>Questions about these Terms, the Privacy Policy, or a report of abuse can be sent by email to <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a>. Please include the app version and enough detail for us to understand the issue. Do not send passwords or other secrets. This is the same address shown as the developer contact on the stores where Mingle is published. If you are in India, write to the same address with "Grievance" in the subject line: our grievance officer aims to resolve complaints within fifteen (15) working days, and you may escalate an unresolved complaint to the Data Protection Board of India.</p>
 <h2 id="16-general">16. General</h2>
 <p>These Terms and the Privacy Policy are the entire agreement between you and us about Mingle. If a provision is found unenforceable, the remaining provisions stay in force. A failure to enforce a provision is not a waiver. You may not transfer your rights under these Terms; we may transfer ours in connection with a merger, acquisition or sale of the service. There are no third-party beneficiaries. Headings are for convenience only.</p>
 <p>We may update these Terms from time to time. If we make a material change, we will publish the new version in the app and ask you to accept it before you continue using Mingle. The version and effective date are shown at the top of this document.</p></article>
 </main>
 <footer><div class="wrap">
-<p>Mingle · Questions, privacy requests and abuse reports: <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a></p>
-<p>&copy; 2026 Mingle. This page is the privacy policy and terms of service for the Mingle Android app.</p>
+<p>Mingle &middot; Questions, privacy requests and abuse reports: <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a></p>
+<p>&copy; 2026 Mingle. These pages are the privacy policy and terms of service for the Mingle Android app.</p>
 </div></footer>
+<script>
+(function(){
+  try{
+    var saved = localStorage.getItem('mingle_lang_choice');
+    if(saved) return;                       // the visitor already chose a language
+    var here = document.documentElement.lang;
+    var want = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    want = String(want).toLowerCase().split('-')[0];
+    var map = {"es": "es/privacy.html", "hi": "hi/privacy.html"};                           // language -> path of the translated page
+    var target = map[want];
+    if(target && want !== here){ location.replace(target); }
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
