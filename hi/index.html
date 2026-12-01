@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mingle · गोपनीयता नीति</title>
+<meta name="description" content="Mingle आपके डेटा को कैसे संभालता है: कोई खाता नहीं, संदेशों का इतिहास नहीं, Google AdMob के विज्ञापन और Cloudflare का रिले।">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://dantevallejos-1.github.io/privacy.html">
+<link rel="alternate" hreflang="es" href="https://dantevallejos-1.github.io/es/privacy.html">
+<link rel="alternate" hreflang="hi" href="https://dantevallejos-1.github.io/hi/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://dantevallejos-1.github.io/privacy.html">
+<style>
+:root{--accent:#F5C518;--ink:#0A0A0B;--body:#3C3C43;--muted:#6B6B75;--line:#E6E6EA;--bg:#FFFFFF;--soft:#FAFAFB}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:#0A0A0B;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:2px}
+a:hover{background:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{background:var(--ink);color:#fff}
+header.site .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.logo{width:26px;height:26px;border-radius:8px;background:var(--accent);display:inline-block;flex:0 0 auto}
+.brand{font-weight:700;letter-spacing:-.01em;color:#fff;text-decoration:none;font-size:16px}
+header.site nav{margin-left:auto;display:flex;gap:16px;align-items:center}
+header.site nav a{color:#CFCFD6;text-decoration:none;font-size:14px;font-weight:500}
+header.site nav a:hover{color:var(--accent);background:none}
+.lang{border:1px solid #33333A;border-radius:999px;padding:3px 10px;font-size:12.5px;color:#CFCFD6}
+.lang a{color:#CFCFD6;text-decoration:none;padding:0 4px}
+.lang a.active{color:var(--accent);font-weight:700}
+.notice{background:#FFF9E6;border:1px solid #F1E3A8;border-radius:10px;padding:10px 14px;font-size:13.5px;color:#5A4B00;margin:22px 0 0}
+.doc{padding:34px 0 10px}
+.doc h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;color:var(--ink);margin:0 0 6px}
+.doc .meta{color:var(--muted);font-size:13.5px;margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.doc h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);margin:34px 0 10px;scroll-margin-top:74px}
+.doc p{margin:0 0 14px}
+.doc strong{color:var(--ink)}
+.doc ul{margin:0 0 16px;padding-left:22px}
+.doc li{margin:0 0 7px}
+.toc{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 30px}
+.toc p{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:28px}
+.toc li{margin:0 0 5px;font-size:14px}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 46px;color:var(--muted);font-size:13.5px}
+footer a{color:var(--body)}
+.hero{padding:52px 0 8px}
+.hero h1{font-size:34px;line-height:1.15;letter-spacing:-.025em;color:var(--ink);margin:0 0 12px}
+.hero p{font-size:17px;color:var(--body);max-width:56ch}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0 10px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s;display:flex;flex-direction:column}
+.card:hover{border-color:var(--accent);transform:translateY(-1px);background:none}
+.card h2{font-size:17px;color:var(--ink);margin:0 0 6px}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.card .go{display:inline-block;margin-top:auto;padding-top:12px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.note{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:14px 18px;margin:26px 0;font-size:14.5px}
+@media(max-width:620px){.cards{grid-template-columns:1fr}.toc ol{columns:1}.doc h1{font-size:25px}.hero h1{font-size:27px}.wrap{padding:0 18px}header.site nav{gap:10px}}
+@media print{header.site,footer,.toc,.notice{display:none}.doc{padding-top:0}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html"><span class="logo"></span> Mingle</a>
+<nav><a href="../index.html">होम</a><a href="../privacy.html">गोपनीयता</a><a href="../terms.html">सेवा की शर्तें</a><span class="lang" title="भाषा"><a href="../privacy.html">English</a><a href="../es/privacy.html">Español</a><a href="../hi/privacy.html" class="active">हिन्दी</a></span></nav>
+</div></header>
+<main class="wrap">
+
+<section class="doc"><div class="hero"><h1>Mingle</h1><p>अनजान लोगों से गुमनाम चैट। कोई खाता नहीं, कोई नाम नहीं, सर्वर पर संदेशों का इतिहास नहीं। ये वही शर्तें हैं जो आप ऐप में स्वीकार करते हैं, यहाँ प्रकाशित ताकि कोई भी पढ़ सके।</p></div>
+<div class="cards">
+<a class="card" href="privacy.html"><h2>गोपनीयता नीति</h2><p>ऐप क्या एकत्र करता है, क्या नहीं, और डेटा कौन संसाधित करता है: विज्ञापनों के लिए Google AdMob, रिले के लिए Cloudflare।</p><span class="go">पढ़ें &rarr;</span></a>
+<a class="card" href="../terms.html"><h2>सेवा की शर्तें</h2><p>Mingle का उपयोग करने के नियम, जिनमें 18 वर्ष से अधिक होने की शर्त और विवादों का समाधान शामिल है।</p><span class="go">पढ़ें &rarr;</span></a>
+</div>
+<div class="note"><strong>संपर्क।</strong> गोपनीयता अनुरोध, दुरुपयोग की शिकायत या किसी भी बात के लिए <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a> पर ईमेल करें। ऐप का संस्करण और पर्याप्त विवरण दें। पासवर्ड कभी न भेजें।</div>
+<p class="meta" style="color:#6B6B75;font-size:13.5px">संस्करण 3.0 &middot; प्रभावी 30 November 2026 &middot; com.mingle.app</p></section>
+</main>
+<footer><div class="wrap">
+<p>Mingle &middot; प्रश्न, गोपनीयता अनुरोध और दुरुपयोग की शिकायतें: <a href="mailto:mingleappcontact@gmail.com">mingleappcontact@gmail.com</a></p>
+<p>&copy; 2026 Mingle. ये पृष्ठ Mingle Android ऐप की गोपनीयता नीति और सेवा की शर्तें हैं।</p>
+</div></footer>
+<script>
+(function(){
+  try{
+    var saved = localStorage.getItem('mingle_lang_choice');
+    if(saved) return;                       // the visitor already chose a language
+    var here = document.documentElement.lang;
+    var want = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+    want = String(want).toLowerCase().split('-')[0];
+    var map = {"es": "../es/privacy.html", "hi": "../hi/privacy.html"};                           // language -> path of the translated page
+    var target = map[want];
+    if(target && want !== here){ location.replace(target); }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
